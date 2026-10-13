@@ -63,3 +63,39 @@ Méthode Agile, Tableau Kanban, Epics, User Stories, Critères d'acceptation, Pu
 # 8. Architecture et schémas
 
 À faire le 20 octobre
+
+# 9. Testing
+
+/
+
+# 10. Sécurité
+
+/
+
+# 11. Hébergement/Déploiement
+
+/
+
+# 13. RGPD
+
+/
+
+# 14. RSE
+
+/
+
+# 15. À mettre en avant
+
+/
+
+# 16. Manuel d'installation
+
+/
+
+# 17. Ressources
+
+/
+
+# 18. Résumés personnels
+
+/
