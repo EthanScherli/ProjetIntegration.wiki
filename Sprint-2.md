@@ -3,12 +3,12 @@ Auteur : Léo
 **Période :** **6/10/2026 13h45** AU **20/10/2026 13h45**  
 **Équipe :**  
 **Product Owner :** Noah KETELS  
-**Scrum Master :** Kylian MOSTIN-VANDERPLANCK
-**Développeurs :** Arnaud, Ethan, Leo, Kylian, Noah, Mustafa, Lucas
+**Scrum Master :** Kylian MOSTIN-VANDERPLANCK  
+**Développeurs :** Arnaud, Ethan, Leo, Kylian, Noah, Mustafa, Lucas  
 
 ## Sprint Planning Meeting
 Responsable de la prise de note : Noah  
-Nous avons fait un planning poker pour avoir la vélocité de nos US. Nous avons rediscuté de certaines US comme la modification de la température.
+Nous avons fait un planning poker pour avoir la vélocité de nos US. Nous avons rediscuté de certaines US comme la modification de la température.  
 ### Liste des US choisies
 
 | ID | Titre / Description | Type (US / Bug / Task) | Estimation | Statut | Responsable |
