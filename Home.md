@@ -21,7 +21,9 @@ L'objectif est donc de de créer un terrarium connecté avec plusieurs caméras 
 
 # 4. Intégrations
 
-On utilise du Dev : Backend/Frontend, Gestion de projet
+- On utilise du Dev : Backend/Frontend, Python, Java
+- Gestion de projet
+- Électronique
 
 # 5. Sprint Planning
 
