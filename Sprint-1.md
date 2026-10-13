@@ -8,7 +8,7 @@ Auteur : Léo
 
 ## Sprint Planning Meeting
 Responsable de la prise de note : Noah  
-
+Lors de ce sprint nous n'avons pas vraiment fait de sprint planning meeting.
 Lors du sprint 1 nous avons :  
 * créé le github
 * créé le github project  
