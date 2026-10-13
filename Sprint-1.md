@@ -1,5 +1,13 @@
 # Sprint 1
+Auteur : Léo  
+**Période :** **29/09/2026 13h45** AU **6/10/2026 13h45**  
+**Équipe :**  
+**Product Owner :** Noah KETELS  
+**Scrum Master :** Kylian MOSTIN-VANDERPLANCK
+**Développeurs :** Arnaud, Ethan, Leo, Kylian, Noah, Mustafa, Lucas
 
+## Sprint Planning Meeting
+Responsable de la prise de note : Noah  
 
 Lors du sprint 1 nous avons :  
 * créé le github
