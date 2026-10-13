@@ -16,6 +16,7 @@ Nous avons fait un planning poker pour avoir la vélocité de nos US. Nous avons
 | **Divers-1** | Remplissage du rapport d'activité, retrospective | Task | 1 | en cours | Ethan |
 | **Divers-2** | Rédaction du wiki sprint 2 | Task | 2 | en cours | Léo |
 | **Divers-3** | Correction du wiki sprint 1 | Task | 1 | en cours | Léo |
+| **Divers-4** | Test des différents composants électroniques reçus | 1 | A faire | Arnaud |
 | **US-1.1** | En tant qu'utilisateur, je veux consulter la température en temps réel de mon vivarium. | User Story | 3 | A faire | Ethan |
 | **US-1.5** | En tant qu'utilisateur, je veux pouvoir modifier le statut de la lumière | User Story | 5 | A faire | Arnaud |
 | **US-3.1** | En tant que visiteur, je veux pouvoir créer un compte avec mon adresse email et un mot de passe | User Story| 13 | A faire| Kylian |
