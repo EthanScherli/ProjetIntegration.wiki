@@ -8,9 +8,12 @@ Auteur : Léo
 
 ## Sprint Planning Meeting
 Responsable de la prise de note : Noah  
-Lors de ce sprint nous n'avons pas vraiment fait de sprint planning meeting.
+Lors de ce sprint nous n'avons pas vraiment fait de sprint planning meeting.  
+
+
 Lors du sprint 1 nous avons :  
 * créé le github
+* créé les User Stories
 * créé le github project  
 * Rempli le github project avec les User Stories  
 <img width="320" height="527" alt="image" src="https://github.com/user-attachments/assets/2485195e-197c-4ef5-b8e8-9ad1daafe96a" />
