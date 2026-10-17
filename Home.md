@@ -62,7 +62,18 @@ Méthode Agile, Tableau Kanban, Epics, User Stories, Critères d'acceptation, Pu
 
 # 8. Architecture et schémas
 
-À faire le 20 octobre
+Maquette de l'application : 
+
+<img width="311" height="473" alt="image" src="https://github.com/user-attachments/assets/561f553c-9e3b-4aa9-b10c-48dd082672ce" />
+
+Schéma DB : 
+
+<img width="1899" height="861" alt="image" src="https://github.com/user-attachments/assets/9fb10caf-69ac-4ce2-bd79-db1f210adf8f" />
+
+Arborescence actuelle (17 octobre 17h45)
+
+<img width="176" height="461" alt="image" src="https://github.com/user-attachments/assets/817a6deb-e20a-4fee-bb23-3346e11862d7" />
+
 
 # 9. Testing
 
