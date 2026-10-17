@@ -74,6 +74,17 @@ Arborescence actuelle (17 octobre 17h45)
 
 <img width="176" height="461" alt="image" src="https://github.com/user-attachments/assets/817a6deb-e20a-4fee-bb23-3346e11862d7" />
 
+Page de connexion : 
+
+<img width="708" height="467" alt="image" src="https://github.com/user-attachments/assets/8a50191b-1d5d-453f-9249-f3478068bbc4" />
+
+Page de création de compte : 
+
+<img width="728" height="464" alt="image" src="https://github.com/user-attachments/assets/6c8844b4-3d6e-42ad-83d6-c6f82ee7bf40" />
+
+Page d'info : 
+
+<img width="709" height="464" alt="image" src="https://github.com/user-attachments/assets/dda75647-4f34-406b-a91c-c7945eddc4af" />
 
 # 9. Testing
 
