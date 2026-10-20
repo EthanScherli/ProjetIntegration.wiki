@@ -21,7 +21,7 @@ L'objectif est donc de de créer un terrarium connecté avec plusieurs caméras 
 
 # 4. Intégrations
 
-- On utilise du Dev : Backend/Frontend, Python, Java
+- Dev : Backend/Frontend, Python, Javascript, react
 - Gestion de projet
 - Électronique
 
@@ -70,9 +70,13 @@ Schéma DB :
 
 <img width="1899" height="861" alt="image" src="https://github.com/user-attachments/assets/9fb10caf-69ac-4ce2-bd79-db1f210adf8f" />
 
-Arborescence actuelle (17 octobre 17h45)
+Arborescence actuelle (17 octobre 17h45) : 
 
 <img width="176" height="461" alt="image" src="https://github.com/user-attachments/assets/817a6deb-e20a-4fee-bb23-3346e11862d7" />
+
+Architecture Pages : 
+
+<img width="604" height="374" alt="image" src="https://github.com/user-attachments/assets/d3a34032-a74c-4493-84ec-ec220525176a" />
 
 Page de connexion : 
 
