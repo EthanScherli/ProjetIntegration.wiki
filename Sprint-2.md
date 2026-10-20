@@ -32,5 +32,22 @@ Discord, Teams
 Personnes présentes : Arnaud, Ethan, Leo, Kylian, Noah, Mustafa, Lucas  
 
 ## Sprint Review
+Nous avons terminé les taches suivantes :  
+* la création de la page de connexion  
+* la création de la page d'inscription  
+* la création de la page de dashboard 
+* le système de création du compte  
+* le système de connexion
+* le système de déconnexion
+* la création de la DB
+
+En revanche nous n'avons pas terminé :  
+* la lecture de la temprérature
+* la lecture de l'humidité
+* la modification de la température
+* la modification de l'humidité
+* le visionnage de la caméra principale
+* la détection du dernier emplacement du python
 
 ## Sprint Retrospective
+Tout se passe plus ou moins comme prévu. Nous avons juste des problèmes d'électronique ce qui nous ralenti dans la progression de certains points.
