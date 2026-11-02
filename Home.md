@@ -39,9 +39,9 @@ L'objectif est donc de de créer un terrarium connecté avec plusieurs caméras 
 
 Sprint 1 : /
 
-Sprint 2 : Fini le 20
+Sprint 2 : Fini le 20 octobre
 
-Sprint 3 : À faire le 20 octobre
+Sprint 3 : En cours
 
 Sprint 4 : À faire le 10 novembre
 
