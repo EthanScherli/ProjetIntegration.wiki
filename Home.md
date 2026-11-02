@@ -1,8 +1,18 @@
 **Bienvenue dans le projet du Python en python !**
 
+# 0. Infos
+## Membres : 
+- Kylian Mostin-Vanderplanck
+- Léo Lelievre
+- Ethan Scherlippens
+- Arnaud Peeters
+- Lucas Schenkel
+- Mustafa Hasanov
+- Noah Ketels
+
 # 1. Le Client
 
-Le client est le père de Noah, il compte s'acheter un python et le placer dans un terrarium. L'objectif est donc de créer un terrarium connecté qui permet de faciliter la surveillance du python et d'augmenter son confort. 
+Le client est le père de Noah, il compte s'acheter un python et le placer dans un terrarium. L'objectif est donc de créer un terrarium connecté qui permet de faciliter la surveillance du python et d'augmenter son confort. Les utilisateurs cibles sont donc des propriétaires de python. Noah a des rendez-vous avec son père toutes les semaines pour lui partager l'avancée et lui poser les questions pour la suite du projet. 
 
 
 # 2. Le Projet
@@ -15,7 +25,7 @@ L'objectif est donc de de créer un terrarium connecté avec plusieurs caméras 
 ## Lien des sprints : <br />
 **Sprint 1 : [Lien 1](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-1) <br />**
 **Sprint 2 : [Lien 2](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-2) <br />**
-**Sprint 3 : Lien 3 <br />**
+**Sprint 3 : [Lien 3](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-3) <br />**
 **Sprint 4 : Lien 4 <br />**
 **Sprint 5 : Lien 5 <br />**
 
@@ -100,7 +110,7 @@ Page d'info :
 
 # 11. Hébergement/Déploiement
 
-/
+La base de données est hébergée sur Supabase.
 
 # 13. RGPD
 
