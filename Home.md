@@ -2,13 +2,16 @@
 
 # 0. Infos
 ## Membres : 
-- Kylian Mostin-Vanderplanck
-- Léo Lelievre
-- Ethan Scherlippens
-- Arnaud Peeters
-- Lucas Schenkel
-- Mustafa Hasanov
-- Noah Ketels
+
+| Etudiant| Nom sur GitHub |
+| :--- | :--- |
+| Kylian Mostin-Vnaderplanck | kylianmv |
+| Léo Lelievre | Touiiix |
+| Ethan Scherlippens | EthanScherli |
+| Arnaud Peeters | arnaudpeeters104-bit |
+| Lucas Schenkel | Lucas-schnkl |
+| Mustafa Hasanov | LeRoiJeanKins |
+| Noah Ketels | Nigmabprod |
 
 # 1. Le Client
 
