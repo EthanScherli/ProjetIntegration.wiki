@@ -52,8 +52,8 @@ Sprint 5 : À faire le 24 novembre
 ### Liste de nos choix et justifications : 
 
 #### 6.1 Unités de traitement
-- Raspberry Pi (modèle 4) avec alimentation, carte Micro SD et boîtier.
-- Raspberry Pi Pico (Pico W besoin de Wi-Fi) pour faire l'interface avec les capteurs.
+- Raspberry Pi (modèle 5) avec alimentation, carte Micro SD et boîtier.
+- Raspberry Pi Pico W (Pico W besoin de Wi-Fi) pour faire l'interface avec les capteurs.
 #### 6.2 Capteurs
 - 2x Capteurs de température/humidité : DHT11 (idéalement DHT22 pour plus de précision dans un vivarium).
 - 1x Capteur de luminosité : Photorésistance (LDR) ou capteur I2C.
