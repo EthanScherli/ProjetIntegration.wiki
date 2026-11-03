@@ -110,7 +110,7 @@ Page d'info :
 
 # 11. Hébergement/Déploiement
 
-La base de données est hébergée sur Supabase.
+La base de données est hébergée sur Supabase. Le site est pour l'instant en local.
 
 # 13. RGPD
 
