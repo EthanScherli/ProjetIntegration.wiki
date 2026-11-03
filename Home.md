@@ -79,9 +79,8 @@ Maquette de l'application :
 
 <img width="311" height="473" alt="image" src="https://github.com/user-attachments/assets/561f553c-9e3b-4aa9-b10c-48dd082672ce" />
 
-Schéma DB : 
-
-<img width="1899" height="861" alt="image" src="https://github.com/user-attachments/assets/9fb10caf-69ac-4ce2-bd79-db1f210adf8f" />
+Schéma DB :  
+<img width="620" height="604" alt="image" src="https://github.com/user-attachments/assets/66267a0b-2355-40dd-a458-38faaeeaf0bd" />  
 
 Arborescence actuelle (17 octobre 17h45) : 
 
@@ -105,7 +104,9 @@ Page d'info :
 
 # 9. Testing
 
-/
+Pour les tests nous utilisons:  
+* vitest
+* 
 
 # 10. Sécurité
 
