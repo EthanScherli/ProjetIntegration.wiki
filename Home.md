@@ -105,8 +105,8 @@ Page d'info :
 # 9. Testing
 
 Pour les tests nous utilisons:  
-* vitest
-* 
+- lancés grace a vitest
+- Renderer DOM (remplace le navigateur pour les tests) : @testing-library/react + jsdom
 
 # 10. Sécurité
 
