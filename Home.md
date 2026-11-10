@@ -29,7 +29,7 @@ L'objectif est donc de de créer un terrarium connecté avec plusieurs caméras 
 **Sprint 1 : [Lien 1](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-1) <br />**
 **Sprint 2 : [Lien 2](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-2) <br />**
 **Sprint 3 : [Lien 3](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-3) <br />**
-**Sprint 4 : Lien 4 <br />**
+**Sprint 4 : [Lien 4](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-4) <br />**
 **Sprint 5 : Lien 5 <br />**
 
 # 4. Intégrations
