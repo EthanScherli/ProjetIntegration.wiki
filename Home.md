@@ -5,7 +5,7 @@
 
 | Etudiant| Nom sur GitHub |
 | :--- | :--- |
-| Kylian Mostin-Vnaderplanck | kylianmv |
+| Kylian Mostin-Vanderplanck | kylianmv |
 | Léo Lelievre | Touiiix |
 | Ethan Scherlippens | EthanScherli |
 | Arnaud Peeters | arnaudpeeters104-bit |
@@ -106,7 +106,7 @@ Page d'info :
 # 9. Testing
 
 Pour les tests nous utilisons:  
-- lancés grace a vitest
+- lancés grâce à vitest
 - Renderer DOM (remplace le navigateur pour les tests) : @testing-library/react + jsdom
 
 # 10. Sécurité
@@ -115,7 +115,7 @@ Pour les tests nous utilisons:
 
 # 11. Hébergement/Déploiement
 
-La base de données est hébergée sur Supabase. Le site est pour l'instant en local.
+La base de données est hébergée sur Supabase. Le site est hébergé sur internet avec ce lien-ci [python-gentil](http://python-gentil.ephec-ti.be:18000/)
 
 # 13. RGPD
 
