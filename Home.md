@@ -80,11 +80,13 @@ Maquette de l'application :
 <img width="311" height="473" alt="image" src="https://github.com/user-attachments/assets/561f553c-9e3b-4aa9-b10c-48dd082672ce" />
 
 Schéma DB :  
+
 <img width="620" height="604" alt="image" src="https://github.com/user-attachments/assets/66267a0b-2355-40dd-a458-38faaeeaf0bd" />  
 
 Arborescence actuelle (17 octobre 17h45) : 
 
 <img width="143" height="917" alt="image" src="https://github.com/user-attachments/assets/cff6c37a-e9bd-4f6d-9121-1a6514f81aac" />  
+
 Architecture Pages : 
 
 <img width="604" height="374" alt="image" src="https://github.com/user-attachments/assets/d3a34032-a74c-4493-84ec-ec220525176a" />
