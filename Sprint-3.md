@@ -1,5 +1,5 @@
 # Sprint 3 
-Auteur : Arnaud 
+Auteur : Arnaud et Lucas
 **Période :** **20/10/2026 13h45** AU **13/11/2026 13h45**  
 **Équipe :**  
 **Product Owner :** Noah KETELS  
@@ -36,18 +36,16 @@ Ce que nous avons terminé (Done) :
 - L'historique et l'affichage des captures de la caméra.
 - Le déploiement du site sur cet url : http://python-gentil.ephec-ti.be:18000 
 - Le système de cycle jour/nuit.
+- La direction artistique du site.
+- La déclaration et la gestion de la mue.
+- L'intégration des appels API.
 
-Ce qui est en relecture (In review) :
-- La déclaration et la gestion de la mue (US 1.7). Le code inclut l'ajout des routes, la récupération de la mue active, l'historique des données de mue et les tests.
-- Le gestionnaire de compte (US 3.4), qui inclut désormais la "Vision famille".
-- L'historique des données (US 1.3).
+Il n'y a plus rien en relecture (In review).
+
 Ce qui est en cours ou à faire (In progress / Sprint Backlog) :
-- Le suivi du cycle jour/nuit et la gestion de la lumière (US 1.5). Bien que le script gestionLumiere.py ait été ajouté, la tâche globale est toujours en cours.
-- L'affichage graphique frontend pour les logs des capteurs et l'implémentation des routes backend.
-- Le déploiement du site web (US 3.5).
 - Le setup de l'électronique du projet.
-- La lecture de la température (US 1.1).
-- Le visionnage de la caméra principale (US 2.1).
-- La détection du dernier emplacement du python (US 2.2), qui est toujours dans le Sprint Backlog.
+- La lecture et la modification de la température.
+- La lecture de la température et de l'humidité.
+
 ## Sprint Retrospective
-Tout se passe plus ou moins comme prévu. Nous avons juste des problèmes d'électronique ce qui nous ralenti dans la progression de certains points.
+Le projet avance bien. Les seuls problèmes rencontrés sont liés au dht11.
