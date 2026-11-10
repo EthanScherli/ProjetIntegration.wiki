@@ -84,7 +84,7 @@ Schéma DB :
 
 Arborescence actuelle (17 octobre 17h45) : 
 
-<img width="143" height="917" alt="image" src="https://github.com/user-attachments/assets/cff6c37a-e9bd-4f6d-9121-1a6514f81aac" />
+<img width="143" height="917" alt="image" src="https://github.com/user-attachments/assets/cff6c37a-e9bd-4f6d-9121-1a6514f81aac" />  
 Architecture Pages : 
 
 <img width="604" height="374" alt="image" src="https://github.com/user-attachments/assets/d3a34032-a74c-4493-84ec-ec220525176a" />
