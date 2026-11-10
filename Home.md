@@ -44,9 +44,9 @@ Sprint 1 : /
 
 Sprint 2 : Fini le 20 octobre
 
-Sprint 3 : En cours
+Sprint 3 : Fini le 10 novembre
 
-Sprint 4 : À faire le 10 novembre
+Sprint 4 : En cours
 
 Sprint 5 : À faire le 24 novembre
 
