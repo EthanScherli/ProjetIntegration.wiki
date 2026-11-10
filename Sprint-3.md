@@ -32,12 +32,10 @@ Personnes présentes : Arnaud, Ethan, Leo, Kylian, Noah, Mustafa, Lucas
 
 ## Sprint Review
 Ce que nous avons terminé (Done) :
-- La création de la page de connexion, de la page d'inscription et de la page du tableau de bord (Dashboard).
-- Le système de création de compte (US 3.1).
-- La connexion au compte (US 3.2) et la déconnexion du compte (US 3.3).
-- La création de la base de données.
-- La réception et le stockage des données capteurs via l'API (US 4.1).
-- La direction artistique du site (US 3.5).
+- Le graphique récupérant et affichant l'historique des données (température, humidité, luminosité).
+- L'historique et l'affichage des captures de la caméra.
+- Le déploiement du site sur cet url : http://python-gentil.ephec-ti.be:18000 
+- Le système de cycle jour/nuit.
 
 Ce qui est en relecture (In review) :
 - La déclaration et la gestion de la mue (US 1.7). Le code inclut l'ajout des routes, la récupération de la mue active, l'historique des données de mue et les tests.
