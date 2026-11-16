@@ -72,7 +72,7 @@ Sprint 5 : À faire le 24 novembre
 
 # 7. Méthodologie
 
- -Méthode Agile : Le projet est plannifié à l'avance et mis continuellement à jour pour éviter tout problème
+- Méthode Agile : Le projet est plannifié à l'avance et mis continuellement à jour pour éviter tout problème
 - Tableau Kanban : Nous utilisons un tableau pour bien voir quelles US est dans quelle situation
 - Epics : Nous avons bien séparé nos US avec des Epics pour les mettre dans différentes catégorie
 - User Stories : Nous avons bien séparé le travail avec chaque User Stories pour simplifé la lecture et la répartition du travail
