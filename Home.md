@@ -83,7 +83,7 @@ Schéma DB :
 
 <img width="620" height="604" alt="image" src="https://github.com/user-attachments/assets/66267a0b-2355-40dd-a458-38faaeeaf0bd" />  
 
-Arborescence actuelle (17 octobre 17h45) : 
+Arborescence actuelle (13 octobre 15h10) : 
 
 <img width="143" height="917" alt="image" src="https://github.com/user-attachments/assets/cff6c37a-e9bd-4f6d-9121-1a6514f81aac" />  
 
@@ -111,11 +111,21 @@ Pour les tests nous utilisons:
 
 # 10. Sécurité
 
-/
+Mustafa est actuellement en train de sécurisé le site web pour qu'il soit en HTTPS et de sécurisé la vision de la caméra pour que uniquement la personne qui possède le pico puisse voir la caméra.
+
+La base de données est hébergée sur Supabase avec les comptes et les mots de passe chiffrés qui les protègent. 
 
 # 11. Hébergement/Déploiement
 
 La base de données est hébergée sur Supabase. Le site est hébergé sur internet avec ce lien-ci [python-gentil](http://python-gentil.ephec-ti.be:18000/)
+
+# 12. DevOps - outils
+
+Voici un de nos pull requests :
+
+<img width="1328" height="886" alt="image" src="https://github.com/user-attachments/assets/0f421f3b-0863-4bd7-925e-b87a3824168f" />
+
+Nous travaillons actuellement sur la pipeline pour faire les tests.
 
 # 13. RGPD
 
