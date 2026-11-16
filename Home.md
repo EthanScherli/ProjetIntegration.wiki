@@ -63,6 +63,7 @@ Sprint 5 : À faire le 24 novembre
 #### 6.3 Actionneurs et Caméra
 - 1x Module Caméra (Webcam USB). Nous avons utilisé ce type de caméra car on en avait une en possession et qu'elle était compatible avec le pi5.
 - 2x Module Relais (2 canaux minimum) pour piloter le chauffage et la lumière.
+- Le software "Motion". Nous avons utilisé ce software car il permettait d'accéder au flux vidéo du raspberry facilement et qu'il avait un méthode de détéction de mouvement intégré.
 
 #### 6.4 Composants électroniques et câblage
 - Résistances : 10kΩ (pour la photorésistance) et 4.7kΩ (pour les capteurs DHT).
