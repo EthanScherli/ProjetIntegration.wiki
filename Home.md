@@ -55,7 +55,7 @@ Sprint 5 : À faire le 24 novembre
 ### Liste de nos choix et justifications : 
 
 #### 6.1 Unités de traitement
-- Raspberry Pi (modèle 5) avec alimentation, carte Micro SD et boîtier. Ce modèle a été choisis car le flux vidéo et la webapp qui tourne dessus demande une quntité significative de puissance de calcul.
+- Raspberry Pi (modèle 5) avec alimentation, carte Micro SD et boîtier. Ce modèle a été choisis car le flux vidéo et la webapp qui tourne dessus demande une quantité significative de puissance de calcul.
 - Raspberry Pi Pico W (Pico W besoin de Wi-Fi) pour faire l'interface avec les capteurs.
 #### 6.2 Capteurs
 - 2x Capteurs de température/humidité : DHT11 (idéalement DHT22 pour plus de précision dans un vivarium).
