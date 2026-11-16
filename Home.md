@@ -61,7 +61,7 @@ Sprint 5 : À faire le 24 novembre
 - 2x Capteurs de température/humidité : DHT11 (idéalement DHT22 pour plus de précision dans un vivarium).
 - 1x Capteur de luminosité : Photorésistance (LDR) ou capteur I2C.
 #### 6.3 Actionneurs et Caméra
-- 1x Module Caméra (Webcam USB). Nous avons utilisé ce type de caméra car on en avait une en possession et qu'elle était compatible avec le pi5.
+- 1x Module Caméra (Webcam USB). Nous avons utilisé ce type de caméra car on en avait une en notre possession et qu'elle était compatible avec le pi5.
 - 2x Module Relais (2 canaux minimum) pour piloter le chauffage et la lumière.
 - Le software "Motion". Nous avons utilisé ce logiciel car il permettait d'accéder au flux vidéo du raspberry facilement et qu'il avait un méthode de détéction de mouvement intégré.
 
