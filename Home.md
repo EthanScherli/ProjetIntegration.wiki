@@ -55,13 +55,13 @@ Sprint 5 : À faire le 24 novembre
 ### Liste de nos choix et justifications : 
 
 #### 6.1 Unités de traitement
-- Raspberry Pi (modèle 5) avec alimentation, carte Micro SD et boîtier.
+- Raspberry Pi (modèle 5) avec alimentation, carte Micro SD et boîtier. Ce modèle a été choisis car le flux vidéo et la webapp qui tourne dessus demande une quntité significative de puissance de calcul.
 - Raspberry Pi Pico W (Pico W besoin de Wi-Fi) pour faire l'interface avec les capteurs.
 #### 6.2 Capteurs
 - 2x Capteurs de température/humidité : DHT11 (idéalement DHT22 pour plus de précision dans un vivarium).
 - 1x Capteur de luminosité : Photorésistance (LDR) ou capteur I2C.
 #### 6.3 Actionneurs et Caméra
-- 1x Module Caméra (Pi Camera V2/V3 ou Webcam USB, idéalement NoIR pour la vision nocturne).
+- 1x Module Caméra (Webcam USB). Nous avons utilisé ce type de caméra car on en avait une en possession et qu'elle était compatible avec le pi5.
 - 2x Module Relais (2 canaux minimum) pour piloter le chauffage et la lumière.
 
 #### 6.4 Composants électroniques et câblage
