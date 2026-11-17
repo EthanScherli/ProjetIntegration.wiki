@@ -71,8 +71,8 @@ Sprint 5 : À faire le 24 novembre
 
 #### 6.5 Langages, librairies et framework
 - **Node js** pour gérer le temps réel et les flux de données continus.
-- **TypeScript **pour pouvoir gérer les types données dans le code afin que tout soit stable et qu'on ait pas d'erreurs de type au niveau des données.
-- **Recharts **pour afficher l'historique des données sous forme de graphique et bien visualiser l'évolution des conditions de vie du python.
+- **TypeScript** pour pouvoir gérer les types données dans le code afin que tout soit stable et qu'on ait pas d'erreurs de type au niveau des données.
+- **Recharts** pour afficher l'historique des données sous forme de graphique et bien visualiser l'évolution des conditions de vie du python.
 - **Let's encrypt** pour sécuriser les connexions au site avec un certificat SSL gratuit et s'assurer que les échanges sont chiffrés.
 - **React** pour construire l'interface utilisateur de manière moderne et propre, avec des blocs réactifs.
 - **Vite** comme outil de build et de développement, parce qu'il est ultra rapide pour lancer et compiler le projet front-end.
