@@ -63,12 +63,33 @@ Sprint 5 : À faire le 24 novembre
 #### 6.3 Actionneurs et Caméra
 - 1x Module Caméra (Webcam USB). Nous avons utilisé ce type de caméra car on en avait une en notre possession et qu'elle était compatible avec le pi5.
 - 2x Module Relais (2 canaux minimum) pour piloter le chauffage et la lumière.
-- Le software "Motion". Nous avons utilisé ce logiciel car il permettait d'accéder au flux vidéo du raspberry facilement et qu'il avait un méthode de détéction de mouvement intégré.
 
 #### 6.4 Composants électroniques et câblage
 - Résistances : 10kΩ (pour la photorésistance) et 4.7kΩ (pour les capteurs DHT).
 - Assortiment de câbles Jumper (Dupont M/M, M/F, F/F).
 - Breadboard.
+
+#### 6.5 Langages, librairies et framework
+- Node js pour gérer le temps réel et les flux de données continus.
+- TypeScript pour pouvoir gérer les types données dans le code afin que tout soit stable et qu'on ait pas d'erreurs de type au niveau des données.
+- Recharts pour afficher l'historique des données sous forme de graphique et bien visualiser l'évolution des conditions de vie du python.
+- Let's encrypt pour sécuriser les connexions au site avec un certificat SSL gratuit et s'assurer que les échanges sont chiffrés.
+- react pour construire l'interface utilisateur de manière moderne et propre, avec des blocs réactifs.
+- vite comme outil de build et de développement, parce qu'il est ultra rapide pour lancer et compiler le projet front-end.
+- express pour monter le serveur web et gérer facilement les routes de l'API backend.
+- supabase pour stocker toutes les données (historique des relevés, etc.) dans une base de données cloud clé en main.
+- vitest pour écrire et exécuter des tests unitaires rapidement dans l'écosystème du projet.
+- jsdom pour simuler un navigateur lors des tests front-end, ce qui permet de tester le code sans lancer un vrai navigateur.
+- Motion (logiciel) pour accéder au flux vidéo du raspberry facilement et pour détecter les mouvements.
+- bycrypt pour hacher les mots de passe des utilisateurs en toute sécurité dans la base de données.
+- webapp vite pour structurer l'application web côté client avec un outil moderne et performant.
+- machine comme module (sur le pipico) pour piloter directement le matériel, les broches et les capteurs branchés.
+- network pour gérer la connexion Wi-Fi du pipico connectée au réseau local.
+- time pour gérer le temps, faire des pauses entre deux mesures et cadencer le code.
+- ntptime pour synchroniser l'heure exacte de la carte via Internet.
+- urequests pour permettre au microcontrôleur d'envoyer des requêtes HTTP (pour poster les relevés de capteurs vers le serveur).
+- ujson comme version légère de JSON adaptée au microcontrôleur pour formater et lire les données facilement.
+
 
 # 7. Méthodologie
 
