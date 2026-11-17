@@ -70,25 +70,25 @@ Sprint 5 : À faire le 24 novembre
 - Breadboard.
 
 #### 6.5 Langages, librairies et framework
-- Node js pour gérer le temps réel et les flux de données continus.
-- TypeScript pour pouvoir gérer les types données dans le code afin que tout soit stable et qu'on ait pas d'erreurs de type au niveau des données.
-- Recharts pour afficher l'historique des données sous forme de graphique et bien visualiser l'évolution des conditions de vie du python.
-- Let's encrypt pour sécuriser les connexions au site avec un certificat SSL gratuit et s'assurer que les échanges sont chiffrés.
-- react pour construire l'interface utilisateur de manière moderne et propre, avec des blocs réactifs.
-- vite comme outil de build et de développement, parce qu'il est ultra rapide pour lancer et compiler le projet front-end.
-- express pour monter le serveur web et gérer facilement les routes de l'API backend.
-- supabase pour stocker toutes les données (historique des relevés, etc.) dans une base de données cloud clé en main.
-- vitest pour écrire et exécuter des tests unitaires rapidement dans l'écosystème du projet.
-- jsdom pour simuler un navigateur lors des tests front-end, ce qui permet de tester le code sans lancer un vrai navigateur.
-- Motion (logiciel) pour accéder au flux vidéo du raspberry facilement et pour détecter les mouvements.
-- bycrypt pour hacher les mots de passe des utilisateurs en toute sécurité dans la base de données.
-- webapp vite pour structurer l'application web côté client avec un outil moderne et performant.
-- machine comme module (sur le pipico) pour piloter directement le matériel, les broches et les capteurs branchés.
-- network pour gérer la connexion Wi-Fi du pipico connectée au réseau local.
-- time pour gérer le temps, faire des pauses entre deux mesures et cadencer le code.
-- ntptime pour synchroniser l'heure exacte de la carte via Internet.
-- urequests pour permettre au microcontrôleur d'envoyer des requêtes HTTP (pour poster les relevés de capteurs vers le serveur).
-- ujson comme version légère de JSON adaptée au microcontrôleur pour formater et lire les données facilement.
+- **Node js** pour gérer le temps réel et les flux de données continus.
+- **TypeScript **pour pouvoir gérer les types données dans le code afin que tout soit stable et qu'on ait pas d'erreurs de type au niveau des données.
+- **Recharts **pour afficher l'historique des données sous forme de graphique et bien visualiser l'évolution des conditions de vie du python.
+- **Let's encrypt** pour sécuriser les connexions au site avec un certificat SSL gratuit et s'assurer que les échanges sont chiffrés.
+- **React** pour construire l'interface utilisateur de manière moderne et propre, avec des blocs réactifs.
+- **Vite** comme outil de build et de développement, parce qu'il est ultra rapide pour lancer et compiler le projet front-end.
+- **Express** pour monter le serveur web et gérer facilement les routes de l'API backend.
+- **Supabase** pour stocker toutes les données (historique des relevés, etc.) dans une base de données cloud clé en main.
+- **Vitest** pour écrire et exécuter des tests unitaires rapidement dans l'écosystème du projet.
+- **Jsdom** pour simuler un navigateur lors des tests front-end, ce qui permet de tester le code sans lancer un vrai navigateur.
+- **Motion (logiciel)** pour accéder au flux vidéo du raspberry facilement et pour détecter les mouvements.
+- **Bycrypt** pour hacher les mots de passe des utilisateurs en toute sécurité dans la base de données.
+- **Webapp vite** pour structurer l'application web côté client avec un outil moderne et performant.
+- **Machine** comme module (sur le pipico) pour piloter directement le matériel, les broches et les capteurs branchés.
+- **Network** pour gérer la connexion Wi-Fi du pipico connectée au réseau local.
+- **Time** pour gérer le temps, faire des pauses entre deux mesures et cadencer le code.
+- **NtpTime** pour synchroniser l'heure exacte de la carte via Internet.
+- **Urequests** pour permettre au microcontrôleur d'envoyer des requêtes HTTP (pour poster les relevés de capteurs vers le serveur).
+- **Ujson** comme version légère de JSON adaptée au microcontrôleur pour formater et lire les données facilement.
 
 
 # 7. Méthodologie
