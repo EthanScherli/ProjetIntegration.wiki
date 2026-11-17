@@ -20,7 +20,7 @@ Le client est le père de Noah, il compte s'acheter un python et le placer dans 
 
 # 2. Le Projet
 
-L'objectif est donc de de créer un terrarium connecté avec plusieurs caméras qui permettront d'indiquer la dernière position du python. Voir la température et l'humidité du terrarium. On pourra avoir un historique de ces données aussi. Il y aura aussi un cycle jour/nuit pour le python.
+L'objectif est de de créer un terrarium connecté avec une caméra qui permettra d'indiquer la dernière position du python. Nous avons des éléments électroniques permettant de surveiller la température, l'humidité et la luminosité. Un graphique avec les anciennes données enregistrées ainsi qu'un historique de déplacement qui stocke des vidéos des derniers déplacements enregistrés. Il y aura aussi un cycle jour/nuit qui pourra être modifié à la guise du client pour le python. La possibilité de déclarer une mue du python pour suivre son cycle. Il y a un système de compte et de famille pour permettre à plusieurs personnes de pouvoir surveiller le python tout en ayant que le créateur de la famille qui peut déclarer une mue.
 
 
 # 3. Backlog et gestionnaire de tâches
