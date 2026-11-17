@@ -175,7 +175,3 @@ Nous travaillons actuellement sur la pipeline pour faire les tests.
 # 17. Ressources
 
 /
-
-# 18. Résumés personnels
-
-/
