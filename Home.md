@@ -146,7 +146,7 @@ La base de données est hébergée sur Supabase avec les comptes et les mots de 
 
 # 11. Hébergement/Déploiement
 
-La base de données est hébergée sur Supabase. Le site est hébergé sur internet avec ce lien-ci [python-gentil](https://python-gentil.ephec-ti.be:18000/)
+La base de données est hébergée sur Supabase. Le site est hébergé sur internet avec ce lien-ci [python-gentil](https://python-gentil.ephec-ti.be/)
 
 # 12. DevOps - outils
 
