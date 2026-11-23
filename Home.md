@@ -150,11 +150,17 @@ La base de données est hébergée sur Supabase. Le site est hébergé sur inter
 
 # 12. DevOps - outils
 
+### PR
+
 Voici un de nos pull requests :
 
 <img width="1328" height="886" alt="image" src="https://github.com/user-attachments/assets/0f421f3b-0863-4bd7-925e-b87a3824168f" />
 
+### Tests
+
 Nous travaillons actuellement sur la pipeline pour faire les tests.
+
+### Outils
 
 Nous avons utilisé **Discord** pour pouvoir communiquer entre nous et partager notre avancée hors rendez-vous physique étant un outil simple à utiliser et que nous avons l'habitude d'utiliser. Nous utilisons **Github Wiki** pour la documentation du projet, ayant l'habitude de l'utiliser pendant nos cours à l'EPHEC. Pour ce qui est du code nous avons utilisés **Github** étant imposé par le projet. Pour ce qui est du suivis Agile et des tâches, nous utilisons **Github Project** et **Excel** pour mieux suivre l'avancé du projet avec des outils que nous avons déjà utilisés.
 
