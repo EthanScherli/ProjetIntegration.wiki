@@ -156,13 +156,33 @@ Voici un de nos pull requests :
 
 Nous travaillons actuellement sur la pipeline pour faire les tests.
 
+Nous avons utilisé **Discord** pour pouvoir communiquer entre nous et partager notre avancée hors rendez-vous physique étant un outil simple à utiliser et que nous avons l'habitude d'utiliser. Nous utilisons **Github Wiki** pour la documentation du projet, ayant l'habitude de l'utiliser pendant nos cours à l'EPHEC. Pour ce qui est du code nous avons utilisés **Github** étant imposé par le projet. Pour ce qui est du suivis Agile et des tâches, nous utilisons **Github Project** et **Excel** pour mieux suivre l'avancé du projet avec des outils que nous avons déjà utilisés.
+
 # 13. RGPD
 
 /
 
 # 14. RSE
 
-/
+## Démarche RSE
+
+Dans le cadre de la conception de ce vivarium connecté, une attention particulière a été portée aux enjeux de responsabilité sociétale, environnementale et éthique. Ce projet s'inscrit dans une logique d'éco-conception tout en plaçant le bien-être de l'animal et la sécurité des données au cœur de son architecture.
+
+### Sobriété énergétique
+
+Sur le plan matériel, l'architecture repose sur un microcontrôleur Raspberry Pi Pico W programmé pour la collecte des données des capteurs (température, humidité, luminosité). Ce choix permet de maintenir une consommation électrique extrêmement faible en continu, contrairement à l'utilisation permanente d'un ordinateur complet pour des tâches d'acquisition simples.
+
+Côté logiciel, une démarche de sobriété numérique a été appliquée dans la conception de l'API et de l'interface web. Les requêtes vers la base de données PostgreSQL sont filtrées côté serveur afin de ne transférer sur le réseau que le volume de données strictement nécessaire à l'affichage des graphiques. L'application web, développée avec React et Vite, privilégie des mises à jour ciblées des composants plutôt que le rechargement complet des pages, limitant ainsi la bande passante et les ressources processeur sollicitées chez le client.
+
+### Bien-être animal, sécurité et protection des données
+
+La finalité première du système est de garantir des conditions de vie optimales au python et en assurant un suivi des périodes sensibles comme la mue. L'intégration d'une surveillance vidéo permet aux propriétaires d'observer l'animal à distance sans avoir à ouvrir le vivarium, ce qui limite les manipulations inutiles et le stress causé au reptile.
+
+La sécurité des usages est également encadrée par une gestion fine des permissions. La distinction entre le rôle d'**Administrateur (Chef de famille)** et le rôle **Famille (lecture seule)** permet de partager l'observation du vivarium avec des proches tout en verrouillant les actions critiques, comme la déclaration d'une mue. Cette séparation prévient tout risque d'erreur humaine pouvant nuire à la santé de l'animal.
+
+### Durabilité et réparabilité
+
+Enfin, le choix d'une architecture modulaire basée sur des composants standards et accessibles favorise la durabilité économique et matérielle du projet. En cas de défaillance d'un capteur ou d'un module, il est possible de remplacer uniquement la pièce défectueuse à moindre coût sans devoir renouveler l'ensemble de l'installation, luttant ainsi contre l'obsolescence programmée des solutions propriétaires fermées.
 
 # 15. À mettre en avant
 
