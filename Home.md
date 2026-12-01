@@ -166,7 +166,33 @@ Nous avons utilisé **Discord** pour pouvoir communiquer entre nous et partager 
 
 # 13. RGPD
 
-/
+## Conformité RGPD : Réflexions et mises en place
+
+Dans le cadre du développement de notre application de surveillance de vivarium, nous avons intégré dès la conception (*Privacy by Design*) les exigences du Règlement Général sur la protection des données. Bien que le système surveille principalement un environnement animalier, il collecte et traite des données à caractère personnel liées aux utilisateurs.
+
+### 1. Cartographie des données et base légale
+
+Nous avons identifié les données personnelles traitées par l'application :
+* **Données d'identification :** Pseudonyme et adresse e-mail de l'utilisateur.
+* **Données d'authentification :** Mot de passe (stocké sous forme hachée) et jetons de session.
+* **Données multimédias :** Flux vidéo en direct et clips enregistrés provenant de la caméra du vivarium, susceptibles de capturer involontairement une personne passant devant la vitre.
+
+### 2. Application des principes fondamentaux du RGPD
+
+* **Minimisation des données :** Nous ne collectons que les données strictement nécessaires au fonctionnement du service. Aucune donnée superflue (nom civil complet, adresse postale, numéro de téléphone ou date de naissance) n'est demandée à l'inscription ; seuls un pseudonyme et une adresse e-mail sont requis.
+* **Limitation de la conservation :**
+  * **Clips vidéo :** L'historique des enregistrements caméra est limité aux **10 derniers clips**, avec rotation automatique et suppression des anciens fichiers sur le stockage afin d'éviter toute conservation illimitée d'images.
+* **Confidentialité et sécurité des données :**
+  * **Chiffrement et hachage :** Les mots de passe ne sont jamais stockés en clair ; ils sont hachés via l'algorithme **`bcryptjs`** avant insertion en base de données PostgreSQL.
+  * **Sécurisation des sessions :** L'authentification utilise des jetons JWT transmis via des cookies **`HttpOnly`**, empêchant leur lecture par des scripts côté client.
+  * **Contrôle d'accès et cloisonnement :** Chaque utilisateur n'a accès qu'aux données de son propre vivarium ou de la famille à laquelle il a été explicitement rattaché. La séparation des rôles empêche toute modification non autorisée des paramètres ou de l'historique.
+  * **Communication chiffrée :** Les échanges entre le client web, le serveur Express et la base de données sont protégés par HTTPS/TLS.
+
+### 3. Droits des personnes concernées
+
+L'interface de **Gestion du compte** permet aux utilisateurs d'exercer leurs droits directement depuis l'application :
+* **Droit d'accès et de rectification :** L'utilisateur peut consulter ses informations de profil et ses rattachements familiaux à tout moment.
+* **Droit à l'effacement / Droit à l'oubli :** L'utilisateur dispose de la possibilité de quitter un groupe famille.
 
 # 14. RSE
 
