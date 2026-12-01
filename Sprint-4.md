@@ -11,7 +11,9 @@
 
 ## Sprint Planning Meeting
 * **Responsable de la prise de notes :** Noah  
-* **Résumé :** Estimation des tâches via un Planning Poker afin de déterminer la vélocité cible du sprint (**31 points**).
+* **Résumé :** Nous avons fait un planning poker pour estimer la vélocité de nos US.
+
+.
 
 ### Liste des US et tâches choisies
 
