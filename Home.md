@@ -30,7 +30,7 @@ L'objectif est de de créer un terrarium connecté avec une caméra qui permettr
 **Sprint 2 : [Lien 2](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-2) <br />**
 **Sprint 3 : [Lien 3](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-3) <br />**
 **Sprint 4 : [Lien 4](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-4) <br />**
-**Sprint 5 : Lien 5 <br />**
+**Sprint 5 : [Lien 5](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-5) <br />**
 
 # 4. Intégrations
 
@@ -46,9 +46,9 @@ Sprint 2 : Fini le 20 octobre
 
 Sprint 3 : Fini le 10 novembre
 
-Sprint 4 : En cours
+Sprint 4 : FIni le 24 novembre
 
-Sprint 5 : À faire le 24 novembre
+Sprint 5 : En cours
 
 # 6. Technologies 
 
