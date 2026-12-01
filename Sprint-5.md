@@ -50,13 +50,13 @@
 
 **Vélocité réalisée :** 
 
-### Ce que nous avons terminé (Done – 12 pts)
+### Ce que nous avons terminé (Done – )
 
 
-### Ce qui est en cours (In Progress / In Review – 28 pts)
+### Ce qui est en cours (In Progress / In Review – )
 
 
-### Ce qui est en attente / à reporter (Sprint Backlog – 5 pts)
+### Ce qui est en attente / à reporter (Sprint Backlog – )
 
 ---
 
