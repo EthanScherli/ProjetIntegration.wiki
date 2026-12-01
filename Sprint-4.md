@@ -33,7 +33,7 @@
 | **US-1.8** | En tant qu'utilisateur je veux voir les dates de mue avec les heures minutes secondes | Tache technique | 1 | Fini | Léo |
 | **US-1.9** | En tant qu'utilisateur je veux une zone pour mettre des mues manuellement | Tache technique | 2 | Fini | Léo |
 | **TT-04** | faire le logo | Tache technique | 2 | En attente | Léo |
-| **US-6.2** | En tant qu'utilisateur, je veux pouvoir voir mes dernières données même sans connexion | User Story | 3 | En attente | A définir |
+| **US-6.2** | En tant qu'utilisateur, je veux pouvoir voir mes dernières données même sans connexion | User Story | 3 | Fini | Noah |
 
 
 ---
