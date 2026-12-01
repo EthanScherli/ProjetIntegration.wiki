@@ -24,8 +24,8 @@
 | **Divers-3** | Test des différents composants électroniques reçus | Task | 2 | Fini | Arnaud, Ethan, Lucas |
 | **Divers-4** | Corriger le confort en % | Task | 1 | Fini | Kylian |
 | **Divers-5** | Solutionner le problème de chauffage | Task | 2 | En cours | Ethan |
-| **Divers-6** | Souder les composants électroniques & corriger DHT11 | Task | 4 | En cours | Arnaud, Ethan, Lucas |
-| **US-5.1** | En tant qu'utilisateur, je veux pouvoir naviguer sur le site simplement sur mon téléphone | User Story | 4 | En cours | Noah |
+| **Divers-6** | Souder les composants électroniques & corriger DHT11 | Task | 4 | Fini | Arnaud, Ethan, Lucas |
+| **US-5.1** | En tant qu'utilisateur, je veux pouvoir naviguer sur le site simplement sur mon téléphone | User Story | 4 | Fini | Noah |
 | **TT-01** | En tant qu'utilisateur, je veux que mon application soit sécurisée | Tache technique | 3 | Fini | Mustafa |
 | **US-1.6** | En tant qu'utilisateur, je veux que mon compte soit associé au pico | User Story | 5 | En cours | Ethan |
 | **US-2.3** | En tant qu'utilisateur, je veux que la caméra soit associée à mon compte et sécurisée | User Story | 2 | Fini | Mustafa |
