@@ -1,6 +1,6 @@
 # Sprint 5
 **Auteur :** Kylian  
-**Période :** **13/11/2026 13h45** au **24/11/2026 13h45**  
+**Période :** **24/11/2026 13h45** au **08/12/2026 13h45**  
 
 **Équipe :**  
 * **Product Owner :** Noah KETELS  
@@ -31,8 +31,6 @@
 | **US-2.3** | En tant qu'utilisateur, je veux que la caméra soit associée à mon compte et sécurisée | User Story | 2 | En relecture | Mustafa |
 | **US-1.8** | En tant qu'utilisateur je veux voir les dates de mue avec les heures minutes secondes | User Story | 1 | En relecture | Léo |
 | **US-1.9** | En tant qu'utilisateur je veux une zone pour mettre des mues manuellement | User Story | 2 | En relecture | Léo |
-| **Divers-6** | Souder les composants électroniques & corriger DHT11 | Task | 4 | Fini | Arnaud, Ethan, Lucas |
-| **US-5.1** | En tant qu'utilisateur, je veux pouvoir naviguer sur le site simplement sur mon téléphone | User Story | 4 | Fini | Noah |
 
 
 
