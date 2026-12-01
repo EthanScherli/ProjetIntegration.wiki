@@ -48,37 +48,23 @@
 
 ## Sprint Review
 
-**Vélocité réalisée :** 12 / 34 points
+**Vélocité réalisée :** 
 
 ### Ce que nous avons terminé (Done – 12 pts)
 
-* **US-5.1 (4 pts)** : Initialisation de l'application telephone (Noah).
-* **Divers-4 (1 pt)** : Corriger le confort en % (Kylian).
-* **Divers-6 (4 pts)** : Souder les composants (Arnaud, Ethan, Lucas).
-* **Divers-1 (1 pts)** : rédaction du rapport et rétrospective (Kylian, Léo).
-* **Divers-2 (2 pts)** : Rédaction du wiki sprint 5 (Ethan, Mustafa).
 
 ### Ce qui est en cours (In Progress / In Review – 28 pts)
-- Presque toutes les US TT et Taches diverses que nous avons finies sont en Review car nous n'avons pas eu le temps de review les taches des autres
 
 
 ### Ce qui est en attente / à reporter (Sprint Backlog – 5 pts)
-- Certaines taches n'ont pas eu le temps d'être commencées comme la réalisation du logo ou bien la page lorsque l'utilisateur est déconnecté d'internet
 
 ---
 
 ## Sprint Retrospective
 
 ### Ce qui a bien fonctionné
-- **Communication et assiduité :** Présence complète de l'équipe aux Daily Scrums tous les 2 jours (EPHEC, Discord, Teams).
-- **Avancement fonctionnel :** La presque totalité des taches assignées importantes ont été finies
+
 
 ### Ce qui est à améliorer
-- **Charge engagée trop importante :** 37 points planifiés pour 22 points clôturés, entraînant trop de tâches menées en parallèle.
-- **Validation des tâches (*In Review*) :** Plusieurs éléments avancés (**US-5.1**, **TT-01**, **US-2.1**, **Divers-4**, **Divers-6**) sont restés en attente de relecture avant la fin du sprint.
-- **Dépendances matérielles :** Le problème de chauffage (**Divers-5**) freinent encore l'association complète avec le Pico (**US-1.6**).
 
 ### Actions pour le Sprint final
-1. **Clôturer en priorité** les tâches actuellement en *In Review* dès le début du sprint.
-2. **Réduire la charge engagée** lors du Planning Poker afin d'aligner les objectifs avec la capacité réelle de l'équipe.
-3. **Finaliser le chauffage** (**Divers-5**) pour débloquer l'intégration matérielle avec le Pico (**US-1.6**).
