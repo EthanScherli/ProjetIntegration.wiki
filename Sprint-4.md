@@ -1,5 +1,5 @@
 # Sprint 4
-**Auteur :** Kylian  
+**Auteur :** Kylian, Léo, Ethan
 **Période :** **13/11/2026 13h45** au **24/11/2026 13h45**  
 
 **Équipe :**  
@@ -19,10 +19,10 @@
 
 | ID | Titre / Description | Type (US / Bug / Task) | Estimation | Statut | Responsable |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| **Divers-1** | Remplissage du rapport d'activité, rétrospective | Task | 1 | En cours | Kylian, Léo |
-| **Divers-2** | Rédaction du wiki sprint 4 | Task | 2 | En cours | Kylian, Léo |
-| **Divers-3** | Test des différents composants électroniques reçus | Task | 2 | En cours | Arnaud, Ethan, Lucas |
-| **Divers-4** | Corriger le confort en % | Task | 1 | En cours | Kylian |
+| **Divers-1** | Remplissage du rapport d'activité, rétrospective | Task | 1 | Fini | Kylian, Léo |
+| **Divers-2** | Rédaction du wiki sprint 4 | Task | 2 | Fini | Kylian, Léo |
+| **Divers-3** | Test des différents composants électroniques reçus | Task | 2 | Fini | Arnaud, Ethan, Lucas |
+| **Divers-4** | Corriger le confort en % | Task | 1 | Fini | Kylian |
 | **Divers-5** | Solutionner le problème de chauffage | Task | 2 | En cours | Ethan |
 | **Divers-6** | Souder les composants électroniques & corriger DHT11 | Task | 4 | En cours | Arnaud, Ethan, Lucas |
 | **US-5.1** | En tant qu'utilisateur, je veux pouvoir naviguer sur le site simplement sur mon téléphone | User Story | 4 | En cours | Noah |
