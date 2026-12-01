@@ -1,5 +1,5 @@
 # Sprint 4
-**Auteur :** Kylian, Léo, Ethan
+**Auteur :** Kylian, Léo, Ethan        
 **Période :** **13/11/2026 13h45** au **24/11/2026 13h45**  
 
 **Équipe :**  
