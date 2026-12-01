@@ -1,5 +1,5 @@
 # Sprint 5
-**Auteur :** Kylian  
+**Auteur :** Ethan
 **Période :** **24/11/2026 13h45** au **08/12/2026 13h45**  
 
 **Équipe :**  
