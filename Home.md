@@ -96,14 +96,19 @@ Ce projet permettra au client d'avoir un Terrarium connecté qui coûtera bien m
 
 # 7. Méthodologie
 
-- Méthode Agile : Le projet est plannifié à l'avance et mis continuellement à jour pour éviter tout problème
-- Tableau Kanban : Nous utilisons un tableau pour bien voir quelles US est dans quelle situation
-- Epics : Nous avons bien séparé nos US avec des Epics pour les mettre dans différentes catégorie
-- User Stories : Nous avons bien séparé le travail avec chaque User Stories pour simplifé la lecture et la répartition du travail
-- Critères d'acceptation : Nous vérifions bien que ce que nous réalisons répond bien à notre US 
-- Pull Resquests : Nous faisons des pull requests pour certaines tâches
-- Code Review : Chaque US est vérifiée avant d'être validée par un autre membre de notre groupe
+- Méthode Agile : Nous adoptons une approche itérative et incrémentale découpée en sprints réguliers. Plutôt que de figer l'ensemble du projet dès le départ, notre planification est réévaluée en continu lors de nos réunions. Cette flexibilité nous permet d'ajuster nos priorités face aux imprévus matériels ou logiciels et de livrer des fonctionnalités opérationnelles à chaque étape.
 
+- Tableau Kanban : Nous pilotons l'avancement quotidien de l'équipe via un tableau Kanban structuré en colonnes claires (Backlog / À faire, En cours, En cours de relecture, Terminé). Cet outil offre une visibilité immédiate sur la charge de travail de chacun des 7 membres, permet d'identifier rapidement d'éventuels blocages techniques et évite que deux personnes ne travaillent sur la même tâche en parallèle.
+
+- Epics : Afin de structurer le cahier des charges, nous avons regroupé nos fonctionnalités par grands domaines fonctionnels (par exemple : Gestion des utilisateurs et des rôles, Acquisition et affichage des capteurs, Surveillance vidéo, Suivi biologique et cycle jour/nuit). Ce découpage garantit une vision d'ensemble de l'architecture du projet.
+
+- User Stories : Chaque Epic est déclinée en User Stories précises, rédigées du point de vue de l'utilisateur final. Comme l'US dédiée à la gestion des rôles en lecture seule ou celle du suivi des mues facilite l'estimation de la charge de travail, clarifie l'objectif fonctionnel et permet de répartir équitablement les tâches entre les pôles Web, Base de données et Embarqué.
+
+- Critères d'acceptation : Chaque User Story est accompagnée d'une liste de conditions vérifiables définissant précisément quand la tâche est considérée comme terminée. Avant de clôturer une US, nous testons systématiquement chaque critère en conditions réelles afin de garantir la conformité et la fiabilité du livrable.
+
+- Pull Requests : Pour toute évolution majeure ou modification touchant à des fichiers partagés du dépôt GitHub, le développement s'effectue sur une branche dédiée avant de faire l'objet d'une Pull Request vers la branche principale. Ce mécanisme isole les développements en cours et prévient tout risque de régression sur le code déjà fonctionnel.
+
+- Code Review : Aucune Pull Request n'est fusionnée sans avoir été relue et approuvée par au moins un autre membre de l'équipe. Cette revue croisée permet de vérifier la lisibilité du code, le respect des conventions TypeScript/React, l'absence de failles de sécurité et favorise le partage de connaissances techniques au sein du groupe.
 
 # 8. Architecture et schémas
 
@@ -123,17 +128,29 @@ Architecture Pages :
 
 <img width="604" height="374" alt="image" src="https://github.com/user-attachments/assets/d3a34032-a74c-4493-84ec-ec220525176a" />
 
-Page de connexion : 
+Page de connexion initiale : 
 
 <img width="708" height="467" alt="image" src="https://github.com/user-attachments/assets/8a50191b-1d5d-453f-9249-f3478068bbc4" />
 
-Page de création de compte : 
+Page de connexion finale : 
+
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/f599f40a-ea08-4a75-a082-153bc1587888" />
+
+Page de création de compte initiale : 
 
 <img width="728" height="464" alt="image" src="https://github.com/user-attachments/assets/6c8844b4-3d6e-42ad-83d6-c6f82ee7bf40" />
 
-Page d'info : 
+Page de création de compte finale :
+
+<img width="954" height="506" alt="image" src="https://github.com/user-attachments/assets/9f38d657-2344-4790-ac1c-d1a4e0701c3e" /> 
+
+Page d'info initiale : 
 
 <img width="709" height="464" alt="image" src="https://github.com/user-attachments/assets/dda75647-4f34-406b-a91c-c7945eddc4af" />
+
+Page d'info finale : 
+
+<img width="959" height="512" alt="image" src="https://github.com/user-attachments/assets/bdadcb49-3304-413a-b50f-21bbef4c1dda" />
 
 # 9. Testing
 
@@ -143,7 +160,7 @@ Pour les tests nous utilisons:
 
 # 10. Sécurité
 
-Mustafa est actuellement en train de sécurisé le site web pour qu'il soit en HTTPS et de sécurisé la vision de la caméra pour que uniquement la personne qui possède le pico puisse voir la caméra.
+Mustafa a sécurisé le site web pour qu'il soit en HTTPS et de sécurisé la vision de la caméra pour que uniquement la personne qui possède le pico puisse voir la caméra.
 
 La base de données est hébergée sur Supabase avec les comptes et les mots de passe chiffrés qui les protègent. 
 
