@@ -13,14 +13,21 @@
 | Mustafa Hasanov | LeRoiJeanKins |
 | Noah Ketels | Nigmabprod |
 
+| Sujet | Lien |
+| :--- | :--- |
+| Github Project | [Projects](https://github.com/users/EthanScherli/projects/4) |
+| Site | [Python Gentil](https://python-gentil.ephec-ti.be/) |
+| Gestionnaire | [Github](https://github.com/EthanScherli/ProjetIntegration)|
+
 # 1. Le Client
 
-Le client est le père de Noah, il compte s'acheter un python et le placer dans un terrarium. L'objectif est donc de créer un terrarium connecté qui permet de faciliter la surveillance du python et d'augmenter son confort. Les utilisateurs cibles sont donc des propriétaires de python. Noah a des rendez-vous avec son père toutes les semaines pour lui partager l'avancée et lui poser les questions pour la suite du projet. 
-
+Le client est le père de Noah, il compte s'acheter un serpent et le placer dans un terrarium. L'objectif est donc de créer un terrarium connecté qui permet de faciliter la surveillance du python et d'augmenter son confort. Les utilisateurs cibles sont donc des propriétaires de python. Noah a des rendez-vous avec son père toutes les semaines pour lui partager l'avancée et lui poser les questions pour la suite du projet. Les clients cibles autre que le père de Noah serait toutes les personnes qui voudraient adopter un serpent et les placer dans un terrarium connecté.
 
 # 2. Le Projet
 
-L'objectif est de de créer un terrarium connecté avec une caméra qui permettra d'indiquer la dernière position du python. Nous avons des éléments électroniques permettant de surveiller la température, l'humidité et la luminosité. Un graphique avec les anciennes données enregistrées ainsi qu'un historique de déplacement qui stocke des vidéos des derniers déplacements enregistrés. Il y aura aussi un cycle jour/nuit qui pourra être modifié à la guise du client pour le python. La possibilité de déclarer une mue du python pour suivre son cycle. Il y a un système de compte et de famille pour permettre à plusieurs personnes de pouvoir surveiller le python tout en ayant que le créateur de la famille qui peut déclarer une mue.
+L'objectif est de de créer un terrarium connecté avec une caméra qui permettra d'indiquer la dernière position du python. Nous avons des éléments électroniques permettant de surveiller la température, l'humidité et la luminosité. Un graphique avec les anciennes données enregistrées ainsi qu'un historique de déplacement qui stocke des vidéos des derniers déplacements enregistrés. Il y aura aussi un cycle jour/nuit qui pourra être modifié à la guise du client pour le python. La possibilité de déclarer une mue du python pour suivre son cycle. Il y a un système de compte et de famille pour permettre à plusieurs personnes de pouvoir surveiller le python tout en ayant que le créateur de la famille qui peut déclarer une mue. On a un historique des 10 dernières vidéos en mouvant vu à la caméra.
+
+Ce projet permettra au client d'avoir un Terrarium connecté qui coûtera bien moins cher qu'un préconstruit et qui est facilement modifiable si un composant vient à être cassé. Ce projet permet d'avoir une alternative bien moins chère. Financièrement nous avons opté pour des solutions à moindre coût répondant totalement à nos demandes. Nous avons rencontré des difficultés par rapport au site qui était à la base hébergé sur la box internet de Mustafa.
 
 
 # 3. Backlog et gestionnaire de tâches
@@ -40,15 +47,11 @@ L'objectif est de de créer un terrarium connecté avec une caméra qui permettr
 
 # 5. Sprint Planning
 
-Sprint 1 : /
-
-Sprint 2 : Fini le 20 octobre
-
-Sprint 3 : Fini le 10 novembre
-
-Sprint 4 : FIni le 24 novembre
-
-Sprint 5 : En cours
+**Sprint 1 : [Fini le 13 octobre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-1) <br />**
+**Sprint 2 : [Fini le 20 octobre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-2) <br />**
+**Sprint 3 : [Fini le 10 novembre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-3) <br />**
+**Sprint 4 : [Fini le 24 novembre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-4) <br />**
+**Sprint 5 : [En cours](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-5) <br />**
 
 # 6. Technologies 
 
