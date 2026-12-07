@@ -244,12 +244,98 @@ Enfin, le choix d'une architecture modulaire basée sur des composants standards
 
 # 15. À mettre en avant
 
-/
+Plusieurs aspects techniques et fonctionnels distinguent notre projet des solutions classiques du commerce :
+
+* **Indice de confort dynamique et pondéré :** Plutôt que d'afficher de simples valeurs brutes, notre algorithme calcule un pourcentage de bien-être global adapté en temps réel au cycle **Jour / Nuit** configurable par l'utilisateur. Il attribue un poids différencié selon l'importance vitale de chaque paramètre pour le python (50 % pour la température, 35 % pour l'humidité et 15 % pour la luminosité) et adapte automatiquement ses seuils la nuit afin de ne pas pénaliser l'obscurité.
+* **Architecture hybride sécurisée (IoT + Cloud) :** Le flux vidéo local capturé par le Raspberry Pi 5 et Motion est relayé vers notre serveur AWS via un pont réseau privé, sans exposer directement la caméra sur Internet. L'API Express vérifie l'authentification de l'utilisateur (JWT `HttpOnly`) avant de transmettre l'image sur la route `/flux-cam`, tandis que les détections de mouvement sont automatiquement archivées avec une rotation limitée aux 10 derniers clips sur Supabase Storage.
+* **Gestion fine des droits (Chef de famille vs Lecture seule) :** Le système permet de partager l'accès au vivarium avec d'autres membres du foyer tout en verrouillant les actions sensibles (déclaration/fin de mue, modification des heures de lever et de coucher) au seul administrateur du groupe.
+* **Suivi biologique des mues :** En plus de l'état en temps réel, l'application calcule automatiquement la durée de chaque mue et la fréquence moyenne entre deux cycles à partir de l'historique enregistré, offrant un véritable outil de suivi de santé au propriétaire.
+* **Coût maîtrisé et modularité :** L'association d'un Raspberry Pi Pico W (MicroPython) pour les capteurs et d'un Raspberry Pi 5 pour le traitement vidéo offre une solution complète, réparable pièce par pièce et nettement plus abordable qu'un terrarium connecté propriétaire.
+
+---
 
 # 16. Manuel d'installation
 
-/
+## Prérequis
+
+* **Matériel :** Raspberry Pi 5 (avec carte SD sous Raspberry Pi OS), Raspberry Pi Pico W, capteurs DHT11/DHT22, photorésistance (LDR), module relais, webcam USB.
+* **Logiciels :** Node.js (v18+), npm, Git, Docker & Docker Compose (pour le déploiement serveur), Thonny ou VS Code avec MicroPico (pour le Pico W).
+* **Services externes :** Un projet **Supabase** (base de données PostgreSQL + bucket de stockage public nommé `clips`).
+
+## 1. Configuration de la base de données (Supabase)
+
+1. Créer un nouveau projet sur [Supabase](https://supabase.com/).
+2. Exécuter le script SQL de création des tables (`utilisateurs`, `familles`, `mesures_capteurs`, `mues`, `parametres`, `historique_images`) conformément au schéma de la section 8.
+3. Dans l'onglet **Storage**, créer un bucket public nommé `clips` pour recevoir les vidéos de détection de mouvement.
+
+## 2. Installation et lancement de l'application Web (Frontend & Backend)
+
+1. Cloner le dépôt GitHub :
+
+   ```bash
+   git clone https://github.com/EthanScherli/ProjetIntegration.git
+   cd ProjetIntegration
+   ```
+
+2. Configurer les variables d'environnement (créer un fichier `.env` dans le dossier `server` et/ou à la racine selon votre configuration Docker) avec l'URL de connexion PostgreSQL Supabase, les clés API Supabase et le secret JWT.
+
+3. Lancement en développement local :
+
+   ```bash
+   npm install
+   cd my-app && npm install
+   cd ../server && npm install
+   cd ..
+   npm run dev
+   ```
+
+   L'interface React est accessible sur `http://localhost:5173` et l'API Express sur `http://localhost:3000`.
+
+4. Déploiement en production (Docker Compose + Nginx + Certbot) :
+
+   ```bash
+   docker compose up -d --build
+   ```
+
+## 3. Configuration du Raspberry Pi Pico W (Capteurs)
+
+1. Flasher le firmware MicroPython sur le Raspberry Pi Pico W.
+2. Ouvrir le dossier `scriptsPicoW` dans VS Code (avec l'extension MicroPico) ou Thonny.
+3. Renseigner les identifiants Wi-Fi (SSID et mot de passe) ainsi que l'adresse URL de l'API backend dans le fichier de configuration.
+4. Téléverser les scripts sur le Pico W en renommant le script principal en `main.py` afin qu'il démarre automatiquement à la mise sous tension.
+
+## 4. Configuration de la caméra sur le Raspberry Pi 5
+
+1. Brancher la webcam USB sur le Raspberry Pi 5.
+2. Installer et démarrer le service Motion :
+
+   ```bash
+   sudo apt update && sudo apt install motion -y
+   ```
+
+3. Configurer `/etc/motion/motion.conf` pour activer le flux local, la détection de mouvement et l'envoi automatique des clips `.mp4` vers le bucket Supabase.
+
+---
 
 # 17. Ressources
 
-/
+## Documentation officielle & Frameworks
+
+* **React & TypeScript :** [react.dev](https://react.dev) — Documentation officielle pour la conception des composants et du typage fort.
+* **Vite :** [vite.dev](https://vite.dev) — Guide de configuration du serveur de développement et du build de production.
+* **Express.js :** [expressjs.com](https://expressjs.com) — Documentation du routage API REST et des middlewares Node.js.
+* **Recharts :** [recharts.org](https://recharts.org) — Documentation des graphiques temporels utilisés pour l'historique climatique.
+* **Vitest & Testing Library :** [vitest.dev](https://vitest.dev) — Guides pour l'écriture des tests unitaires et d'intégration avec jsdom.
+
+## Base de données, Hébergement & Sécurité
+
+* **Supabase Docs :** [supabase.com/docs](https://supabase.com/docs) — Documentation PostgreSQL et gestion des buckets Storage.
+* **Docker & Docker Compose :** [docs.docker.com](https://docs.docker.com) — Conteneurisation des services Nginx, Node.js et Certbot.
+* **Let's Encrypt / Certbot :** [certbot.eff.org](https://certbot.eff.org) — Mise en place et renouvellement automatique des certificats SSL/TLS.
+* **RGPD (Autorité de Protection des Données, Belgique) :** [autoriteprotectiondonnees.be](https://www.autoriteprotectiondonnees.be) — Référentiel légal sur la minimisation des données et la sécurité des traitements.
+
+## Embarqué & IoT
+
+* **MicroPython (Raspberry Pi Pico W) :** [docs.micropython.org](https://docs.micropython.org) — Documentation des modules `machine`, `network`, `ntptime`, `urequests` et `ujson`.
+* **Motion Project :** [motion-project.github.io](https://motion-project.github.io) — Documentation sur le streaming vidéo et la détection de mouvement sous Linux.
+* **Guides d'élevage (Python regius) :** Fiches techniques d'herpétologie sur les gradients thermiques (point chaud/froid), l'hygrométrie et les cycles de mue du python royal.
