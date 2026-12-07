@@ -340,7 +340,7 @@ Plusieurs aspects techniques et fonctionnels distinguent notre projet des soluti
 * **Motion Project :** [motion-project.github.io](https://motion-project.github.io) — Documentation sur le streaming vidéo et la détection de mouvement sous Linux.
 * **Guides d'élevage (Python regius) :** Fiches techniques d'herpétologie sur les gradients thermiques (point chaud/froid), l'hygrométrie et les cycles de mue du python royal.
 
-# 18. US Perso
+# 19. US Perso
 
 | Etudiant| US |
 | :--- | :--- |
