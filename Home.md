@@ -339,3 +339,15 @@ Plusieurs aspects techniques et fonctionnels distinguent notre projet des soluti
 * **MicroPython (Raspberry Pi Pico W) :** [docs.micropython.org](https://docs.micropython.org) — Documentation des modules `machine`, `network`, `ntptime`, `urequests` et `ujson`.
 * **Motion Project :** [motion-project.github.io](https://motion-project.github.io) — Documentation sur le streaming vidéo et la détection de mouvement sous Linux.
 * **Guides d'élevage (Python regius) :** Fiches techniques d'herpétologie sur les gradients thermiques (point chaud/froid), l'hygrométrie et les cycles de mue du python royal.
+
+# 18. US Perso
+
+| Etudiant| US |
+| :--- | :--- |
+| Kylian Mostin-Vanderplanck | Gestionnaire de compte, création de la famille, un chef de famille peut déclarer une mue mais les membres non. Les membres de la famille voient les informations du Pico du chef de la famille |
+| Léo Lelievre | Déclaration de mue à une heure précise pour pouvoir surveiller si le cycle de mue suit bien son cours |
+| Ethan Scherlippens | Détection de la température par le Pico pour surveiller la température pour le serpent |
+| Arnaud Peeters | Déclaration du cycle jour/nuit pour pouvoir gérer la lumière en fonction de l'heure, le temps sera adapté pour le serpent |
+| Lucas Schenkel | Historique des données, un graphique qui montre l'histoire des données sur des temps précis pour pouvoir surveiller les moments où on ne peut pas surveiller le serpent |
+| Mustafa Hasanov | Détection de déplacement avec la caméra, permet de surveiller les derniers déplacements sur la caméra en indiquant dans un carré/rectangle ce qui bouge en enregistrant les derniers déplacements du serpent |
+| Noah Ketels | La direction artistique du site web |
