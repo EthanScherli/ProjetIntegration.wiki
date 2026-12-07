@@ -160,13 +160,19 @@ Pour les tests nous utilisons:
 
 # 10. Sécurité
 
-Mustafa a sécurisé le site web pour qu'il soit en HTTPS et de sécurisé la vision de la caméra pour que uniquement la personne qui possède le pico puisse voir la caméra.
+Le site est sécurisé par le protocole HTTPS grâce à un certificat Let’s Encrypt et servi derrière un reverse proxy Nginx. L’administration du serveur hébergé sur AWS est strictement restreinte : l’accès SSH n’est autorisé qu’à l’aide d’une clé privée.
 
-La base de données est hébergée sur Supabase avec les comptes et les mots de passe chiffrés qui les protègent. 
+Concernant la caméra, elle est reliée à notre serveur AWS via un pont réseau depuis son adresse IP locale, sans jamais passé par internet. Le flux vidéo transite ensuite par notre API Express (/flux-cam), qui vérifie l’identité de l’utilisateur avant de relayer l’image.
+
+La base de données PostgreSQL est hébergée sur Supabase. Les mots de passe des comptes ne sont jamais stockés en clair, mais hachés avec bcrypt. L’authentification repose sur des jetons JWT et la base utilise des requêtes paramétrées afin de prévenir les injections SQL et de garantir que seuls les utilisateurs autorisés puissent accéder à leurs données.
 
 # 11. Hébergement/Déploiement
 
-La base de données est hébergée sur Supabase. Le site est hébergé sur internet avec ce lien-ci [python-gentil](https://python-gentil.ephec-ti.be/)
+L’application web est hébergée sur un serveur AWS et accessible en ligne via le sous-domaine de l’école : [python-gentil.ephec-ti.be](https://python-gentil.ephec-ti.be/).
+
+Le déploiement est entièrement conteneurisé à l’aide de Docker Compose. L’architecture repose sur trois conteneurs principaux : un serveur Nginx qui sert l’interface React et joue le rôle de reverse proxy, l’API backend Express (Node.js) tournant sur le port 3000, ainsi que Certbot pour la gestion et le renouvellement des certificats HTTPS via Let’s Encrypt.
+
+Enfin, la base de données PostgreSQL sont hébergés sur Supabase et les clips vidéos se trouve dans un bucket public.
 
 # 12. DevOps - outils
 
