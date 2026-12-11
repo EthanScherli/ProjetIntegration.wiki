@@ -47,11 +47,195 @@ Ce projet permettra au client d'avoir un Terrarium connecté qui coûtera bien m
 
 # 5. Sprint Planning
 
-**Sprint 1 : [Fini le 13 octobre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-1) <br />**
-**Sprint 2 : [Fini le 20 octobre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-2) <br />**
-**Sprint 3 : [Fini le 10 novembre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-3) <br />**
-**Sprint 4 : [Fini le 24 novembre](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-4) <br />**
-**Sprint 5 : [En cours](https://github.com/EthanScherli/ProjetIntegration/wiki/Sprint-5) <br />**
+# 5. Sprints
+
+Sprints de 2 semaines (3 semaines pour le Sprint 3). Vélocité visée : ~20 à 35 points par sprint selon la charge matérielle et logicielle.
+
+### Rôles Scrum
+
+| Rôle | Sprints 1 à 5 |
+| :--- | :--- |
+| **Product Owner** | Noah KETELS |
+| **Scrum Master** | Kylian MOSTIN-VANDERPLANCK |
+| **Développement** | Arnaud PEETERS, Ethan SCHERLIPPENS, Léo LELIEVRE, Kylian MOSTIN-VANDERPLANCK, Noah KETELS, Mustafa HASANOV, Lucas SCHENKEL |
+
+### Responsables des rapports
+
+| Sprint | A. Planning | B. Daily | C. Review | D. Rétrospective |
+| :--- | :--- | :--- | :--- | :--- |
+| **S1** | Noah KETELS | Léo LELIEVRE | Mustafa HASANOV | Léo LELIEVRE |
+| **S2** | Noah KETELS | Kylian MOSTIN-VANDERPLANCK | Léo LELIEVRE | Ethan SCHERLIPPENS |
+| **S3** | Noah KETELS | Kylian MOSTIN-VANDERPLANCK | Arnaud PEETERS & Lucas SCHENKEL | Ethan SCHERLIPPENS |
+| **S4** | Noah KETELS | Kylian MOSTIN-VANDERPLANCK | Kylian MOSTIN-VANDERPLANCK & Léo LELIEVRE | Kylian MOSTIN-VANDERPLANCK & Léo LELIEVRE |
+| **S5** | Noah KETELS | Kylian MOSTIN-VANDERPLANCK | Ethan SCHERLIPPENS | Ethan SCHERLIPPENS |
+
+---
+
+## Sprint 1 — 29 septembre au 6 octobre 2026
+
+**Objectif :** Initialisation du projet, mise en place de l'environnement collaboratif et rédaction du backlog.
+
+#### A. Planning — Noah KETELS
+* **Quand :** 29/09/2026, 13h45 (tous présents).
+* **Déroulement :** Mise en place du dépôt GitHub, structuration du GitHub Project (Epics `E01 Suivi des données`, `E02 Télésurveillance visuelle`, `E03 Utilisateurs`) et rédaction des premières User Stories et tâches techniques (`Créer la DB`, `Setup l'électronique du projet`).
+
+#### B. Daily — Léo LELIEVRE
+* **Outils :** Discord, GitHub Project.
+* **Rythme :** Travail autonome de chacun de son côté avec partage régulier des avancées sur Discord au fur et à mesure des tâches terminées.
+
+#### C. Review — Mustafa HASANOV
+* **Date :** 06/10/2026 à 13h45 (durée : 15 min, tous présents).
+* **Démo :** Présentation du GitHub Project, des Epics et des premières User Stories.
+* **Avis des encadrants :** Abandon de l'application native Android Studio au profit d'une **Progressive Web App (PWA)**, plus pertinente et multi-supports. Validation de l'hébergement sur serveur dédié et du capteur **DHT11** (tolérance max de 2 °C acceptable pour le prototype).
+
+#### D. Rétrospective — Léo LELIEVRE
+* **Vélocité :** 0 pt (sprint d'initialisation et de cadrage).
+* **Positif :** Architecture du backlog et du GitHub Project opérationnelle.
+* **À améliorer :** Équipe encore en phase de prise en main de la méthodologie Scrum ; aucune US fonctionnelle livrée sur ce premier sprint.
+* **Actions :** Organiser un véritable *Planning Poker* dès le début du Sprint 2 pour chiffrer le backlog et lancer les développements.
+
+---
+
+## Sprint 2 — 6 octobre au 20 octobre 2026
+
+**Objectif :** Mettre en place les fondations techniques (base de données, authentification, structure du dashboard) et tester les premiers composants électroniques.
+
+#### A. Planning — Noah KETELS
+* **Quand :** 06/10/2026, 13h45.
+* **US & Tâches engagées :** `US-1.1` (3), `US-1.5` (5), `US-3.1` (13), `US-3.4` (14), `Technic1` (15), `Divers-1` (1), `Divers-2` (2), `Divers-3` (1), `Divers-4` (1) → **55 pts**.
+* **Déroulement :** Réalisation d'un *Planning Poker* pour estimer la vélocité des US et discussion autour du périmètre de contrôle des actionneurs (modification de température/lumière).
+
+#### B. Daily — Kylian MOSTIN-VANDERPLANCK
+* **Outils :** Présentiel à l'EPHEC et distanciel via Discord et Microsoft Teams.
+* **Rythme :** Point de synchronisation tous les 2 jours à 18h (tous présents).
+
+#### C. Review — Léo LELIEVRE
+* **Date :** 20/10/2026.
+* **Livré :** Pages de connexion, d'inscription et structure du dashboard ; système complet d'authentification (création de compte, connexion, déconnexion) ; création de la base de données PostgreSQL.
+* **Non terminé / reporté :** Lecture/modification des capteurs (`US-1.1`, `US-1.5`), visionnage caméra et détection de position du python (`US-2.2`).
+
+#### D. Rétrospective — Ethan SCHERLIPPENS
+* **Positif :** Socle web et base de données en place rapidement.
+* **Problèmes :**
+  * Surestimation de certaines tâches techniques (notamment la création de la base de données à 15 pts) et difficulté d'estimation sur la détection du serpent (`US-2.2`).
+  * Problèmes matériels sur la partie électronique qui ont ralenti l'intégration des capteurs.
+* **Actions :** Recalibrer les estimations au Sprint 3 et concentrer l'équipe électronique sur la stabilisation du câblage et du DHT11.
+
+---
+
+## Sprint 3 — 20 octobre au 13 novembre 2026
+
+**Objectif :** Connecter le frontend à l'API et la base de données, déployer une première version en ligne et livrer les graphiques, la gestion des mues et le flux caméra.
+
+#### A. Planning — Noah KETELS
+* **Quand :** 20/10/2026, 13h45 (sprint de 3 semaines).
+* **US & Tâches engagées :** `US-1.3` (13), `US-1.5` (8), `US-1.7` (8), `US-3.1` (13), `US-3.4` (14), `Technic1` (7), `Divers-1` (1), `Divers-2` (2), `Divers-3` (2) → **68 pts**.
+* **Déroulement :** Réévaluation par Planning Poker des US reportées et répartition claire par pôles (Frontend, Backend/Sécurité, Électronique).
+
+#### B. Daily — Kylian MOSTIN-VANDERPLANCK
+* **Outils :** Présentiel à l'EPHEC et distanciel (Discord, Teams).
+* **Rythme :** Tous les 2 jours à 18h (tous présents).
+
+#### C. Review — Arnaud PEETERS & Lucas SCHENKEL
+* **Date :** 10/11/2026.
+* **Démo / Livré :**
+  * Graphique temporel affichant l'historique des données (température, humidité, luminosité) (`US-1.3`).
+  * Historique et affichage des captures/clips vidéo de la caméra.
+  * Déploiement du serveur web et mise en ligne du site (`http://python-gentil.ephec-ti.be:18000`) (`Technic1`).
+  * Système de cycle jour/nuit, direction artistique du site, intégration des appels API et gestion de la mue (`US-1.7`).
+
+| ID | Titre | Pts | Résultat |
+| :--- | :--- | :---: | :---: |
+| **US-3.1** | Création de compte (e-mail et mot de passe) | 13 | ✅ Terminé (Kylian) |
+| **Technic1** | Création et déploiement du serveur web | 7 | ✅ Terminé (Mustafa) |
+| **US-1.7** | Déclarer début/fin de mue et consulter l'historique | 8 | ⏳ En relecture (Léo) |
+| **US-3.4** | Attribuer un rôle « Famille » (lecture seule) | 14 | ⏳ En relecture (Noah) |
+| **US-1.3** | Historique des données et graphiques | 13 | ↪ En cours (Lucas) |
+| **US-1.5** | Suivre et modifier le cycle jour/nuit | 8 | ↪ En cours (Arnaud) |
+| **Divers-3** | Test des composants électroniques reçus | 2 | ↪ À faire (Arnaud, Ethan, Lucas) |
+
+#### D. Rétrospective — Ethan SCHERLIPPENS
+* **Positif :** Forte avancée fonctionnelle sur le site web, mise en ligne réussie et direction artistique validée.
+* **Problèmes :** Les principales difficultés rencontrées concernent la fiabilité des relevés du capteur **DHT11** et le câblage électronique.
+* **Actions :** Souder les composants pour éliminer les faux contacts de la breadboard et finaliser la relecture des US en attente (`In Review`).
+
+---
+
+## Sprint 4 — 13 novembre au 24 novembre 2026
+
+**Objectif :** Finaliser le cycle jour/nuit personnalisé, améliorer le suivi des mues et l'ergonomie mobile, sécuriser l'application et souder l'électronique.
+
+#### A. Planning — Noah KETELS
+* **Quand :** 13/11/2026, 13h45.
+* **US & Tâches engagées :** `US-1.5` (3), `US-1.6` (5), `US-1.8` (1), `US-1.9` (2), `US-2.3` (2), `US-5.1` (4), `US-6.2` (3), `TT-01` (3), `TT-04` (2), `Divers-1` à `Divers-6` (12) → **37 pts**.
+* **Déroulement :** Découpage plus fin des US (estimations entre 1 et 5 pts) via Planning Poker afin d'avoir des livrables plus rapides à tester.
+
+#### B. Daily — Kylian MOSTIN-VANDERPLANCK
+* **Outils :** Présentiel à l'EPHEC et distanciel (Discord, Teams).
+* **Rythme :** Tous les 2 jours à 18h (présence complète de l'équipe).
+
+#### C. Review — Kylian MOSTIN-VANDERPLANCK & Léo LELIEVRE
+* **Date :** 24/11/2026.
+* **Vélocité réalisée :** **22 / 37 points** clôturés (dont 28 pts codés mais encore en attente de revue).
+* **Démo / Livré :**
+  * Suivi et modification personnalisée du cycle jour/nuit (`US-1.5`).
+  * Affichage détaillé des dates de mue avec heures/minutes/secondes (`US-1.8`) et ajout manuel d'une mue (`US-1.9`).
+  * Association sécurisée de la caméra au compte utilisateur (`US-2.3`) et sécurisation globale de l'application (`TT-01`).
+  * Adaptation mobile de l'interface (`US-5.1`), mode hors-ligne pour les dernières données (`US-6.2`), correction du calcul de confort en % (`Divers-4`) et soudure des composants électroniques (`Divers-6`).
+
+| ID | Titre | Pts | Résultat |
+| :--- | :--- | :---: | :---: |
+| **US-1.5** | Suivre et modifier le cycle jour/nuit à sa guise | 3 | ✅ Terminé (Arnaud) |
+| **US-1.8** | Voir les dates de mue avec heures/minutes/secondes | 1 | ✅ Terminé (Léo) |
+| **US-1.9** | Zone d'ajout manuel des mues | 2 | ✅ Terminé (Léo) |
+| **US-2.3** | Associer la caméra à mon compte et la sécuriser | 2 | ✅ Terminé (Mustafa) |
+| **US-5.1** | Navigation simplifiée sur téléphone | 4 | ✅ Terminé (Noah) |
+| **US-6.2** | Voir les dernières données même sans connexion | 3 | ✅ Terminé (Noah) |
+| **TT-01** | Sécurisation de l'application (HTTPS, JWT, pont caméra) | 3 | ✅ Terminé (Mustafa) |
+| **Divers-3/4/6** | Tests électroniques, confort %, soudure composants | 7 | ✅ Terminé (Arnaud, Ethan, Lucas, Kylian) |
+| **US-1.6** | Associer le compte au Raspberry Pi Pico W | 5 | ↪ Reporté S5 (Ethan) |
+| **Divers-5** | Solutionner le problème de chauffage | 2 | ↪ Reporté S5 (Ethan) |
+| **TT-04** | Création du logo de l'application | 2 | ↪ Reporté S5 (Léo) |
+
+#### D. Rétrospective — Kylian MOSTIN-VANDERPLANCK & Léo LELIEVRE
+* **Positif :** Excellente assiduité aux Daily Scrums et quasi-totalité des fonctionnalités critiques codées.
+* **À améliorer :**
+  * **Charge engagée trop importante (37 pts) :** Trop de tâches menées en parallèle.
+  * **Goulot d'étranglement sur les Code Reviews :** Plusieurs tâches terminées en fin de sprint sont restées bloquées en `In Review` faute de temps pour effectuer les relectures croisées.
+  * **Dépendances matérielles :** Le problème de régulation du chauffage (`Divers-5`) freine encore l'association complète du Pico W (`US-1.6`).
+* **Actions pour le Sprint 5 :**
+  1. Clôturer en priorité les tâches en `In Review` dès le début du sprint.
+  2. Réduire la charge engagée lors du Planning Poker pour l'aligner sur la capacité réelle de l'équipe.
+  3. Finaliser le circuit de chauffage (`Divers-5`) pour débloquer l'intégration matérielle complète (`US-3.5`).
+
+---
+
+## Sprint 5 — 24 novembre au 8 décembre 2026
+
+**Objectif :** Clôturer les relectures en attente, finaliser l'association matérielle du Raspberry Pi Pico W, intégrer le logo et stabiliser la version finale (MVP complet).
+
+#### A. Planning — Noah KETELS
+* **Quand :** 24/11/2026, 13h45.
+* **US & Tâches engagées :** `US-3.5` (5), `US-6.2` (3), `TT-01` (3), `US-2.3` (2), `US-1.8` (1), `US-1.9` (2), `TT-04` (2), `Divers-1` (1), `Divers-2` (2), `Divers-3` (2), `Divers-5` (2) → **25 pts** (charge volontairement réduite suite à la rétrospective du S4).
+
+#### B. Daily — Kylian MOSTIN-VANDERPLANCK
+* **Outils :** Présentiel à l'EPHEC et distanciel (Discord, Teams).
+* **Rythme :** Tous les 2 jours à 18h (tous présents).
+* **Suivi :** Validation rapide des Pull Requests en relecture (`TT-01`, `US-2.3`, `US-1.8`, `US-1.9`), intégration finale du calcul de confort pondéré jour/nuit (`Divers-4`) et résolution des derniers ajustements matériels et graphiques (`TT-04`).
+
+#### C. Review — Ethan SCHERLIPPENS
+* **Date :** 08/12/2026.
+* **Vélocité réalisée :** **25 / 25 points** (100 % des objectifs du sprint atteints).
+* **Démo / Livré :**
+  * Finalisation et fusion de l'ensemble des tâches en relecture : sécurisation complète HTTPS/Nginx/Docker (`TT-01`), flux caméra authentifié (`/flux-cam`, `US-2.3`) et suivi complet des mues avec restriction lecture seule pour les membres de la famille (`US-1.8`, `US-1.9`).
+  * Finalisation du calcul dynamique de l'indice de confort pondéré selon le cycle jour/nuit (`Divers-4`).
+  * Intégration de l'identité visuelle et du logo officiel du projet (`TT-04`).
+  * Association fonctionnelle du Raspberry Pi Pico W au compte utilisateur (`US-3.5`) et validation du circuit de chauffage/relais (`Divers-5`).
+  * Mise à jour complète de la documentation technique, RGPD et RSE sur le Wiki (`Divers-1`, `Divers-2`).
+
+#### D. Rétrospective — Ethan SCHERLIPPENS
+* **Positif :** La réduction de la charge engagée (25 pts contre 37 pts au S4) a permis d'éliminer l'effet goulot d'étranglement sur les Pull Requests et de livrer un produit stable, sécurisé et complet dans les temps.
+* **Bilan global :** L'ensemble des fonctionnalités attendues par le client (surveillance temps réel, caméra sécurisée, historique des clips, suivi des mues, gestion des rôles famille et cycle jour/nuit) est opérationnel en production sur `https://python-gentil.ephec-ti.be/`.
 
 # 6. Technologies 
 
