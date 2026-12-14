@@ -51,7 +51,7 @@
 
 ### Ce que nous avons terminé (Done – 21 pts)
 - **TT-01** : Sécurisation de l'application *(3 pts – Mustafa)*
-- **US-6.2** : Consultation des dernières données même sans connexion *(3 pts – À définir)*
+- **US-6.2** : Consultation des dernières données même sans connexion *(3 pts – Noah)*
 - **TT-04** : Création du logo *(2 pts – Léo)*
 - **US-2.3** : Association et sécurisation de la caméra au compte *(2 pts – Mustafa)*
 - **US-1.9** : Zone d'ajout manuel des mues *(2 pts – Léo)*
