@@ -336,11 +336,34 @@ Page d'info finale :
 
 <img width="959" height="512" alt="image" src="https://github.com/user-attachments/assets/bdadcb49-3304-413a-b50f-21bbef4c1dda" />
 
-# 9. Testing
+## 9. Testing
 
-Pour les tests nous utilisons:  
-- lancés grâce à vitest
-- Renderer DOM (remplace le navigateur pour les tests) : @testing-library/react + jsdom
+### A. Tests unitaires & Code Coverage
+* **Outils :** Vitest (jsdom) et React Testing Library.
+* **Tests implémentés (9 tests automatisés) :**
+  * **Register.test.tsx (7 tests) :** vérification du rendu du formulaire d'inscription, de la validation côté client (format d'email HTML5, correspondance des mots de passe, longueur minimale de 6 caractères) et de la réinitialisation des champs après envoi.
+  * **suiviMue.test.tsx (2 tests) :** vérification de l'affichage initial (*« Aucune mue en cours »*) et du déclenchement d'une nouvelle mue au clic sur *« Déclarer une mue »*.
+* **Résultats du Code Coverage (vitest run --coverage) :**
+  * **Register.tsx :** **100 %** des lignes couvertes.
+  * **suiviMue.tsx :** **42,42 %** des lignes couvertes.
+  * **Couverture globale :** **57,14 %** des lignes et **54,6 %** des instructions.
+### B. Tests d'intégration
+* **Simulation des échanges API (fetch mocké via vi.spyOn) :**
+  * Vérification des appels GET /api/mue/historique et POST /api/mue/demarrer (suiviMue.test.tsx).
+  * Vérification de l'envoi JSON sur POST /api/register et du traitement des réponses HTTP (succès 200, conflit email 409, serveur injoignable) (Register.test.tsx).
+* **Intégration complète :** Validation des communications entre le frontend React, le proxy inverse Nginx, l'API Express et la base de données dans l'environnement Docker.
+
+### C. Tests End-to-End (E2E)
+* **Approche :** Tests fonctionnels manuels sur l'application déployée en production (python-gentil.ephec-ti.be), aucun framework E2E automatisé n'est intégré au projet.
+* **Parcours validés :** Création de compte → Connexion → Déclaration d'une mue → Persistance dans l'historique après rechargement.
+
+### D. Tests physiques
+* **Matériel & Capteurs :** Vérification en conditions réelles des capteurs environnementaux du vivarium (température, hygrométrie) et de la bonne remontée de leurs données vers l'interface.
+
+### E. Bilan
+* **Quoi & Quel type ?** 9 tests unitaires et d'intégration front-end automatisés, complétés par des tests E2E et physiques manuels.
+* **Quand & Comment ?** Écrits lors du développement des fonctionnalités avec Vitest en simulant les actions utilisateur et les réponses serveur.
+* **Point de vue :** Ces tests garantissent la fiabilité des parcours avant chaque mise en production via CI/CD. L'ajout d'un rapport de *code coverage* automatique dans GitHub Actions et de tests E2E automatisés permettrait d'aller encore plus loin.
 
 # 10. Sécurité
 
